@@ -1,9 +1,9 @@
 ﻿// This is the background service worker.
 // It keeps track of the preferences/settings in chrome.storage.local.
 
-// if (typeof chrome !== "undefined") {
-//   var browser = chrome;
-// }
+if (typeof chrome !== "undefined") {
+  var browser = chrome;
+}
 
 importScripts("core/options_schema.js", "core/contact_rules.js");
 
